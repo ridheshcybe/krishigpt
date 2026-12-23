@@ -12,7 +12,7 @@ joblib==1.6.0
 
 # Deep learning framework (PyTorch CUDA 13.0 build for GPU acceleration)
 --extra-index-url https://download.pytorch.org/whl/cu130
-torch==2.12.0+cu130
+torch==2.12.1+cu130
 torchvision==0.27.0+cu130
 
 # Edge deployment & quantization runtimes (Stage 4.1)
